@@ -1,7 +1,7 @@
 **Description**
 
 Often you only need a class for an element type. A good example is a playerclass.
-So you don´t need [enew](https://github.com/sbx320/lua_utils/wiki/classlib:enew) on every onPlayerConnect.
+So you don´t need [enew](https://github.com/sbx320/lua_utils/wiki/classlib-enew) on every onPlayerConnect.
 Just use [registerElementClass](https://github.com/sbx320/lua_utils/wiki/classlib:registerElementClass).
 
 
