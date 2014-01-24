@@ -9,7 +9,7 @@
 - **[<code>bind(function, ...)</code>](https://github.com/sbx320/lua_utils/wiki/bind)**
 - **[<code>pure_virtual()</code>](https://github.com/sbx320/lua_utils/wiki/classlib-pure_virtual)**
 - **[<code>getTypeName(instance)</code>](https://github.com/sbx320/lua_utils/wiki/classlib-getTypeName)**
-- **[<code>addChangeHandler()</code>](https://github.com/sbx320/lua_utils/wiki/classlib-bind)**
+- **[<code>addChangeHandler()</code>](https://github.com/sbx320/lua_utils/wiki/addChangeHandler)**
 
 ## Coding Examples
 ToDo
