@@ -29,5 +29,5 @@ registerElementClass("player", PlayerClass)
 
 local player = getRandomPlayer()
 
-player:hallo() -- output: "Hello! I am [name]"
+player:hello() -- output: "Hello! I am [name]"
 ```
