@@ -7,10 +7,28 @@ Just use [registerElementClass](https://github.com/sbx320/lua_utils/wiki/classli
 
 **Syntax**
 
-`registerElementClass("element", Classname)`
+```lua
+registerElementClass("element", Classname)
+```
 
 
 **Example**
 
-![Example](http://pokit.org/get/img/72e9931e5d4a40bbe262a532a94768f7.jpg)
+```lua
+PlayerClass = {}
+
+function PlayerClass:hello()
+       outputChatBox("Hello! I am "..self:getName(), root)
+end
+
+function PlayerClass:getName()
+      return getPlayerName(self)
+end
+ 
+registerElementClass("player", PlayerClass) 
+
+local player = getRandomPlayer()
+
+player:hallo() -- output: "Hello! I am [name]"
+```
 
