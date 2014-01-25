@@ -1,7 +1,7 @@
 ## Function Documentation
 - **[<code>new(class, ...)</code>](https://github.com/sbx320/lua_utils/wiki/classlib-new)**
 - **[<code>enew(element, class, ...)</code>](https://github.com/sbx320/lua_utils/wiki/enew)**
-- **[<code>inherit(from, other = nil)</code>](https://github.com/sbx320/lua_utils/wiki/classlib-inherit)**
+- **[<code>inherit(from, other = nil)</code>](https://github.com/sbx320/lua_utils/wiki/inherit)**
 - **[<code>registerElementClass(elementType, class)</code>](https://github.com/sbx320/lua_utils/wiki/registerElementClass)**
 - **[<code>delete(instance, ...)</code>](https://github.com/sbx320/lua_utils/wiki/classlib-delete)**
 - **[<code>super(instance/class)</code>](https://github.com/sbx320/lua_utils/wiki/classlib-super)**
